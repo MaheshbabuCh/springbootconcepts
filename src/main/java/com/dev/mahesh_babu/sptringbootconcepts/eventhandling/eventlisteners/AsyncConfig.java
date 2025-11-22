@@ -1,4 +1,4 @@
-package com.dev.mahesh_babu.springbootconcepts.eventhandling.eventlisteners;
+package com.dev.mahesh_babu.sptringbootconcepts.eventhandling.eventlisteners;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

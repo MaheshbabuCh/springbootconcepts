@@ -1,4 +1,4 @@
-package com.dev.mahesh_babu.springbootconcepts.eventhandling.models;
+package com.dev.mahesh_babu.sptringbootconcepts.eventhandling.models;
 
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;

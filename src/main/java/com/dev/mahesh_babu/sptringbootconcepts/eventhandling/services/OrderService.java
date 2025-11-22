@@ -1,12 +1,14 @@
-package com.dev.mahesh_babu.springbootconcepts.eventhandling.services;
+package com.dev.mahesh_babu.sptringbootconcepts.eventhandling.services;
 
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.eventpayloads.OrderCreatedEvent;
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.handlers.OrderHandler;
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.models.Order;
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.repositories.OrderRepository;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.eventpayloads.OrderCreatedEvent;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.handlers.OrderHandler;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.models.Order;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.repositories.OrderRepository;
+import com.zaxxer.hikari.util.IsolationLevel;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Isolation;
 import org.springframework.transaction.annotation.Transactional;
 
 @Service
@@ -23,7 +25,7 @@ public class OrderService {
         this.orderHandler = orderHandler;
     }
 
-    @Transactional(rollbackFor = Exception.class)
+    @Transactional(isolation = Isolation.SERIALIZABLE)
     public void createOrder() {
         Order order = orderHandler.buildOrder();
 

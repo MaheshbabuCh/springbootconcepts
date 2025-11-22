@@ -1,6 +1,6 @@
-package com.dev.mahesh_babu.springbootconcepts;
+package com.dev.mahesh_babu.sptringbootconcepts;
 
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.services.OrderService;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.services.OrderService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;

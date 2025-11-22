@@ -1,7 +1,7 @@
-package com.dev.mahesh_babu.springbootconcepts.eventhandling.handlers;
+package com.dev.mahesh_babu.sptringbootconcepts.eventhandling.handlers;
 
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.eventpayloads.OrderStatus;
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.models.Order;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.eventpayloads.OrderStatus;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.models.Order;
 import org.springframework.stereotype.Component;
 
 import java.util.Date;

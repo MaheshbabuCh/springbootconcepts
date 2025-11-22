@@ -1,4 +1,4 @@
-package com.dev.mahesh_babu.springbootconcepts.eventhandling.eventpayloads;
+package com.dev.mahesh_babu.sptringbootconcepts.eventhandling.eventpayloads;
 
 public enum OrderStatus {
 

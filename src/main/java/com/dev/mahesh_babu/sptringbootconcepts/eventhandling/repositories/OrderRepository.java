@@ -1,6 +1,6 @@
-package com.dev.mahesh_babu.springbootconcepts.eventhandling.repositories;
+package com.dev.mahesh_babu.sptringbootconcepts.eventhandling.repositories;
 
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.models.Order;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.models.Order;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

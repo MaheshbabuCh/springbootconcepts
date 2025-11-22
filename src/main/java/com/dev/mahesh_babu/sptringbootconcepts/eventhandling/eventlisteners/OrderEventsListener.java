@@ -1,6 +1,6 @@
-package com.dev.mahesh_babu.springbootconcepts.eventhandling.eventlisteners;
+package com.dev.mahesh_babu.sptringbootconcepts.eventhandling.eventlisteners;
 
-import com.dev.mahesh_babu.springbootconcepts.eventhandling.eventpayloads.OrderCreatedEvent;
+import com.dev.mahesh_babu.sptringbootconcepts.eventhandling.eventpayloads.OrderCreatedEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Component;
